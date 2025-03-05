@@ -1,0 +1,1 @@
+You can run any shell command in nedusys by doing ``nedu.bash("text")``
